@@ -1,0 +1,28 @@
+name: video_call_app
+description: "app supported video call"
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  zego_uikit_prebuilt_call: ^4.21.1
+  zego_uikit_signaling_plugin: ^2.8.19
+  firebase_core: ^4.2.1
+  firebase_messaging: ^16.0.4
+  cached_network_image: ^3.4.1
+  faker: ^2.2.0
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

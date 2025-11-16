@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "527851078928",
+    "project_id": "videocallapp-d4824",
+    "storage_bucket": "videocallapp-d4824.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527851078928:android:fa728904b926c4e8981195",
+        "android_client_info": {
+          "package_name": "com.example.video_call_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkRS7y8baNbbLsITVAPU7H3kgGDV86TeY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
