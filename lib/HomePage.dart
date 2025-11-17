@@ -1,6 +1,8 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
-import 'package:zego_uikit/zego_uikit.dart';
 import 'package:zego_uikit_prebuilt_call/zego_uikit_prebuilt_call.dart';
+import 'package:zego_uikit/zego_uikit.dart';
 
 class Homepage extends StatefulWidget {
   const Homepage({super.key});
@@ -18,19 +20,20 @@ class _HomepageState extends State<Homepage> {
     return Scaffold(
       body: Center(
         child: Column(
-          crossAxisAlignment: CrossAxisAlignment.center,
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text("Home"),
             SizedBox(height: 20),
             TextFormField(
               controller: userId,
+              onChanged: (_) => setState(() {}),
               decoration: InputDecoration(
                 hintText: "Enter Id",
-
               ),
             ),
             TextFormField(
               controller: userName,
+              onChanged: (_) => setState(() {}),
               decoration: InputDecoration(
                 hintText: "Enter User Name",
               ),

@@ -102,6 +102,8 @@ class _LoginPageState extends State<LoginPage> {
                           context,
                           MaterialPageRoute(builder: (context) => Homepage()),
                         );
+                        print("id :${idController.text}");
+                        print("userName :${userNameController.text}");
                       }
                     },
                     style: ElevatedButton.styleFrom(
